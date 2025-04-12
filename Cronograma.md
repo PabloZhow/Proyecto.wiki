@@ -58,12 +58,13 @@ Primeras pruebas de conexión con un dispositivo Android.
 
 Entregables: Herramientas instaladas, entorno de desarrollo listo, y scripts iniciales.
 
-* # Sprint 5 (Semana 5): Extracción de Datos Básica (SMS, Contactos, Registros de Llamadas)
-Objetivo del Sprint: Desarrollar y probar los scripts para extraer datos básicos de un dispositivo Android (SMS, contactos, registros de llamadas).
+* # Semana 5 (13/04 -> 20/04): 
 
 Actividades:
-
-Desarrollar scripts de Python para la extracción de SMS, registros de llamadas, contactos.
+Definición de la metodología del proyecto en Trello. (Danitza)
+Presentación del cronograma Wiki (Christian) y diseño Canva (Danitza)
+Creación de wiki para presentar proyectos similares (Christian)
+Diagrama de flujo del proyecto en Lucidchart (Pablo) -> Claude ai (Borrar)
 
 Realizar pruebas con dispositivos Android reales o emulados.
 
