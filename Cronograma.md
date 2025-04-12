@@ -1,4 +1,4 @@
-*#  Sprint 1 (Semana 1): Presentación del Proyecto y Definición de Objetivos
+* # Sprint 1 (Semana 1): Presentación del Proyecto y Definición de Objetivos
 Objetivo del Sprint: Definir el nombre del proyecto, establecer objetivos, explicar el propósito, y las tareas iniciales.
 
 Actividades:
